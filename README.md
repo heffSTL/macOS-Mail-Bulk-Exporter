@@ -1,6 +1,6 @@
 macOS Mail Bulk Exporter
 
-  • Allows you to export macOS Mail messages in bulk to a number of output formats including PDF, DOCX, RTF, and HTML. 
+  • Allows you to export macOS Mail messages in bulk to a number of searchable output formats including PDF, DOCX, RTF, and HTML. 
   • This app overcomes the 100 message limit that macOS has for exported messages. 
   • It includes the ability to filter messages by date, sender, recipient, subject, contents, and mailbox name. 
   • Messages can be exported with or without embedded images and with or without attachments. Mailboxes can be exported with or without sub-folders.
