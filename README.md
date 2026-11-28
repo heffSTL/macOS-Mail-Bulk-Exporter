@@ -48,8 +48,8 @@ USING IT
   When it finishes, the output folder opens in Finder.
 
 FULL DISK ACCESS
-  This program requires Full Disk Access to run. You will be prompted to enable this if it isn't already on.
+  • This program requires Full Disk Access to run. You will be prompted to enable this if it isn't already on.
 
 GATEKEEPER WARNING
-  This app is "ad-hoc signed" and will show a Gatekeeper warning on first launch. It will need to be de-quarantined to run the first time: 
-  Example: sudo xattr -r -d com.apple.quarantine /path/to/MyApp.app
+  • This app is "ad-hoc signed" and will show a Gatekeeper warning on first launch. It will need to be de-quarantined to run the first time: 
+  • Example: sudo xattr -r -d com.apple.quarantine /path/to/MyApp.app
