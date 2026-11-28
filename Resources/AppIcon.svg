@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#5AC8FA"/>
+      <stop offset="1" stop-color="#0A5BE0"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#04265e" flood-opacity="0.45"/>
+    </filter>
+    <filter id="tile" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)" filter="url(#tile)"/>
+  <g filter="url(#sh)">
+    <rect x="262" y="200" width="500" height="300" rx="42" fill="#FFFFFF"/>
+    <path d="M286 228 L512 404 L738 228" fill="none" stroke="#1A6FEA" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M487 530 H537 V640 H622 L512 748 L402 640 H487 Z" fill="#FFC857" stroke="#FFC857" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M330 650 V790 Q330 812 352 812 H672 Q694 812 694 790 V650" fill="none" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
